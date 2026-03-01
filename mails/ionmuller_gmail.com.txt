@@ -1,0 +1,2 @@
+Verify link:
+http://localhost/site_complex/verify.php?email=ionmuller%40gmail.com&token=ac55c50adfe19eed59ee62bcc93cfd0edd891e5d6f71e032

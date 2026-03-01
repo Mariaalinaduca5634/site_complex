@@ -1,0 +1,2 @@
+Verify link:
+http://localhost/site_complex/verify.php?email=biancaloop%40gmail.com&token=854f12ad9ebf355aa3b4969c3c251e5936b8da21aea33685
